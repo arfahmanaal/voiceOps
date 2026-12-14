@@ -132,9 +132,9 @@ Key decisions:
 
 ## Screenshots
 
-![Screenshot 1](docs/Screenshots/Screenshot1.png)
+![Screenshot 1](docs/screenshots/Screenshot1.png)
 
-![Screenshot 2](docs/Screenshots/Screenshot2.jpg)
+![Screenshot 2](docs/screenshots/Screenshot2.jpg)
 
-![Screenshot 3](docs/Screenshots/Screenshot3.jpg)
+![Screenshot 3](docs/screenshots/Screenshot3.jpg)
 
