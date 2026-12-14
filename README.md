@@ -129,15 +129,11 @@ Key decisions:
 - Free-tier LLM limits make full evaluations slow; the client paces itself and can fall back to a smaller model.
 - Hinglish replies are spoken with a Hindi voice, which may mispronounce some English words.
 - In batch mode, each audio file is one customer turn unless `--conversation` is used.
-## Project structure
- 
-```
-README.md  .env.example  requirements.txt  run.py  app.py  demo.py
-src/                  agent, rag, retriever, kb, dates, speech, textnorm, llm, scoring, baseline, config
-evaluate*.py  check_setup.py  voice_test.py
-.streamlit/           theme for the demo app
-docs/screenshots/     images used in this README
-sample_outputs/       example output of run.py
-report.pdf  demo.mp4
-```
- 
+
+## Screenshots
+
+![Screenshot 1](docs/Screenshots/Screenshot1.png)
+
+![Screenshot 2](docs/Screenshots/Screenshot2.jpg)
+
+![Screenshot 3](docs/Screenshots/Screenshot3.jpg)
